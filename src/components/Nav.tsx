@@ -38,7 +38,7 @@ export default function Nav() {
         </div>
         <div className="nav__end">
           {isSignedIn && <Account />}
-          <Link to="/dashboard" className="pill">{isSignedIn ? "Dashboard" : "Start refining"}</Link>
+          <Link to="/dashboard" className="nav__cta">{isSignedIn ? "Dashboard" : "Start refining"} <span aria-hidden="true">→</span></Link>
           <button className="nav__toggle" aria-expanded={open} aria-controls="nav-links" aria-label={open ? "Close menu" : "Open menu"} onClick={() => setOpen((o) => !o)}>
             <span /><span />
           </button>
