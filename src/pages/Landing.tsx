@@ -4,6 +4,11 @@ import Footer from "../components/Footer";
 import Nav from "../components/Nav";
 import { useScrollMotion } from "../lib/motion";
 
+// Hero imagery from Superdesign's "Deep Red Style" template, loaded from its own image host as the template does.
+const ATMOSPHERE = "https://framerusercontent.com/images/9zvwRJAavKKacVyhFCwHyXW1U.png?width=1536&height=1024";
+const HAND_REACHING = "https://framerusercontent.com/images/KNhiA5A2ykNYqNkj04Hk6BVg5A.png?width=1540&height=1320";
+const HAND_RECEIVING = "https://framerusercontent.com/images/X89VFCABCEjjZ4oLGa3PjbOmsA.png?width=1542&height=1002";
+
 const STATEMENT = "We refine the space between what you meant and what you typed.";
 const ENGINES = ["ChatGPT", "Claude", "Gemini", "Perplexity", "Midjourney", "Nano Banana", "Sora", "Veo 3"];
 
@@ -74,12 +79,17 @@ function Hero() {
         <div className="hero__grain" />
       </div>
 
+      <div className="hero__atmo" aria-hidden="true">
+        <img src={ATMOSPHERE} alt="" />
+      </div>
+      <div className="hero__hand hero__hand--l" aria-hidden="true">
+        <img src={HAND_REACHING} alt="" width="1540" height="1320" fetchPriority="high" />
+      </div>
+      <div className="hero__hand hero__hand--r" aria-hidden="true">
+        <img src={HAND_RECEIVING} alt="" width="1542" height="1002" fetchPriority="high" />
+      </div>
+
       <div className="hero__content">
-        <div className="touch" aria-hidden="true">
-          <img className="touch__hand touch__hand--l" src="/touch_left.webp" alt="" width="1985" height="845" fetchPriority="high" />
-          <img className="touch__hand touch__hand--r" src="/touch_right.webp" alt="" width="1985" height="845" fetchPriority="high" />
-          <span className="touch__spark" />
-        </div>
         <h1 className="hero__title">
           <span className="rise" style={{ "--i": 0 } as CSSProperties}>RefinerAI.</span>
           <em className="rise" style={{ "--i": 1 } as CSSProperties}>The prompt refinery.</em>

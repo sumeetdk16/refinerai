@@ -8,7 +8,7 @@ Built by [Sumeet Kobarne](https://sumeetdk.me). It has a "Deep Red" landing page
 
 ## Features
 
-- **Landing page:** deep red atmospheric hero with two 3D hands reaching for each other, fingertips almost touching (a nod to Michelangelo's *Creation of Adam*), a soft glow in the gap, film grain and dot grid; scroll-driven word reveal; tilted "how it works" cards; parallax output gallery; before/after example; pricing; feedback form.
+- **Landing page:** Superdesign "Deep Red" hero: red atmospheric backdrop, two floating hands reaching in from the corners, glowing serif headline, film grain and dot grid; scroll-driven word reveal; tilted "how it works" cards; parallax output gallery; before/after example; pricing; feedback form.
 - **Refine studio** (`/dashboard`):
   - Text, Image and Video modes, each with its own target engines (ChatGPT, Claude, Gemini, Perplexity, Midjourney, Nano Banana, DALL·E, Adobe Firefly, Sora, Veo 3, Pika, Kling)
   - 12 expert roles, plus your own custom roles (saved in the browser)
@@ -63,7 +63,7 @@ src/
   lib/auth.tsx           Clerk wrapper with guest fallback
   lib/motion.ts          scroll reveal / parallax driver
   styles.css             design tokens and all styles
-public/                  images, hand renders (touch_left/right.webp), video
+public/                  showcase images and video
 ```
 
 ## Deploying
@@ -72,5 +72,5 @@ Any static host works. On Vercel: **Add New → Project → Import** this repo. 
 
 ## Credits
 
-- Landing page style inspired by the "Deep Red" style in the Superdesign library.
-- Hero composition inspired by Michelangelo's *The Creation of Adam* (public domain). Hands rendered from the [WebXR generic hand model](https://github.com/immersive-web/webxr-input-profiles) (MIT License, © 2019 Amazon).
+- Landing page built on the "Deep Red Style" template from the Superdesign library.
+- Hero hands and atmosphere image come from Superdesign's "Deep Red Style" template and load from its image host (framerusercontent.com).
