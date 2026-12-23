@@ -127,6 +127,11 @@ section[id], footer[id] { scroll-margin-top: 84px; }
 .hero__atmo::after { content: ""; position: absolute; inset: 0; background: linear-gradient(to bottom, transparent 55%, var(--bg)); }
 .hero__hand { position: absolute; z-index: 1; pointer-events: none; user-select: none; mix-blend-mode: hard-light; opacity: 0.8; }
 .hero__hand img { width: 100%; height: auto; object-fit: contain; }
+/* Cursor depth parallax: the left hand is "closer", so it travels further; the right hand moves the opposite way. */
+.hero__hand { transition: translate 0.9s var(--ease); will-change: translate; }
+.hero__hand--l { translate: calc(var(--mx) * -70px) calc(var(--my) * -110px); }
+.hero__hand--r { translate: calc(var(--mx) * 55px) calc(var(--my) * 90px); }
+.hero__atmo img { transition: translate 1.2s var(--ease), scale 1.2s var(--ease); translate: calc(var(--mx) * -18px) calc(var(--my) * -18px); scale: 1.04; }
 .hero__hand--l { left: -5%; top: -15%; width: 40vw; max-width: 800px; animation: float-hand-left 12s ease-in-out infinite; }
 .hero__hand--r { right: -5%; bottom: -5%; width: 35vw; max-width: 700px; animation: float-hand-right 14s ease-in-out infinite; }
 .hero__hand img { opacity: 0; animation: hand-in 1.8s var(--ease) 0.2s forwards; }
