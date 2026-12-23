@@ -4,10 +4,10 @@ import Footer from "../components/Footer";
 import Nav from "../components/Nav";
 import { useScrollMotion } from "../lib/motion";
 
-// Hero imagery from Superdesign's "Deep Red Style" template, loaded from its own image host as the template does.
-const ATMOSPHERE = "https://framerusercontent.com/images/9zvwRJAavKKacVyhFCwHyXW1U.png?width=1536&height=1024";
-const HAND_REACHING = "https://framerusercontent.com/images/KNhiA5A2ykNYqNkj04Hk6BVg5A.png?width=1540&height=1320";
-const HAND_RECEIVING = "https://framerusercontent.com/images/X89VFCABCEjjZ4oLGa3PjbOmsA.png?width=1542&height=1002";
+// Hero imagery from Superdesign's "Deep Red Style" template, saved locally in public/hero.
+const ATMOSPHERE = "/hero/atmosphere.webp";
+const HAND_REACHING = "/hero/hand-reaching.webp";
+const HAND_RECEIVING = "/hero/hand-receiving.webp";
 
 const STATEMENT = "We refine the space between what you meant and what you typed.";
 const ENGINES = ["ChatGPT", "Claude", "Gemini", "Perplexity", "Midjourney", "Nano Banana", "Sora", "Veo 3"];

@@ -8,3 +8,4 @@ original-build
 .push-log.txt
 .deploy-log.txt
 .vercel
+.hero-log.txt

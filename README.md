@@ -63,7 +63,7 @@ src/
   lib/auth.tsx           Clerk wrapper with guest fallback
   lib/motion.ts          scroll reveal / parallax driver
   styles.css             design tokens and all styles
-public/                  showcase images and video
+public/                  showcase images, video, hero/ images
 ```
 
 ## Deploying
@@ -73,4 +73,4 @@ Any static host works. On Vercel: **Add New → Project → Import** this repo. 
 ## Credits
 
 - Landing page built on the "Deep Red Style" template from the Superdesign library.
-- Hero hands and atmosphere image come from Superdesign's "Deep Red Style" template and load from its image host (framerusercontent.com).
+- Hero hands and atmosphere image come from Superdesign's "Deep Red Style" template (saved in `public/hero`).
