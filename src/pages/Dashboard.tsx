@@ -165,7 +165,7 @@ export default function Dashboard() {
   return (
     <div className="studio">
       <header className="studio__bar">
-        <Link to="/" className="wordmark">RefinerAI.</Link>
+        <Link to="/" className="wordmark">RefractAI.</Link>
         <div className="studio__bar-end">
           <span className="meter" title={isSignedIn ? "Refinements left today" : "Guest refinements left"}>
             <b>{freePlan ? refinesLeft : "∞"}</b> {freePlan ? `of ${LIMITS.refinements} refinements left${isSignedIn ? " today" : ""}` : "refinements"}

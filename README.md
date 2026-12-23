@@ -1,4 +1,4 @@
-# RefinerAI 2.0
+# RefractAI
 
 **The prompt refinery.** Paste a rough prompt, pick the AI it's for, and get back a production-ready prompt written in the structure that model reads best: XML for Claude, Markdown for ChatGPT, one flowing line for Midjourney.
 
@@ -38,7 +38,7 @@ Defaults live in `src/lib/config.ts`. Override them with a `.env.local` file (se
 | Variable | Purpose |
 | --- | --- |
 | `VITE_CLERK_PUBLISHABLE_KEY` | Clerk publishable key |
-| `VITE_API_URL` | RefinerAI backend (default `https://refinerai-backend.onrender.com`) |
+| `VITE_API_URL` | Refine backend (default `https://refinerai-backend.onrender.com`) |
 
 ### Backend endpoints used
 

@@ -30,7 +30,7 @@ export default function Nav() {
   return (
     <nav className={`nav${scrolled || open ? " nav--solid" : ""}${open ? " nav--open" : ""}`} aria-label="Main">
       <div className="nav__inner">
-        <Link to="/" className="wordmark">RefinerAI.</Link>
+        <Link to="/" className="wordmark">RefractAI.</Link>
         <div className="nav__links" id="nav-links">
           {LINKS.map(([label, href]) => (
             <a key={href} href={href} onClick={() => setOpen(false)}>{label}</a>

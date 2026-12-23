@@ -23,7 +23,7 @@ async function call(path: string, init: RequestInit = {}, token?: string | null)
   try {
     res = await fetch(`${API_URL}${path}`, { ...init, headers });
   } catch {
-    throw Object.assign(new Error("Can't reach the RefinerAI server. It may be waking up, so try again in a few seconds."), { usage: undefined });
+    throw Object.assign(new Error("Can't reach the RefractAI server. It may be waking up, so try again in a few seconds."), { usage: undefined });
   }
   const data = await read(res);
   if (!res.ok) throw Object.assign(new Error(data.error || data.output || "Something went wrong."), { usage: data.usage });

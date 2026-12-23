@@ -53,8 +53,8 @@ export default function Footer() {
           <li><Link to="/dashboard">Dashboard</Link></li>
         </ul>
       </div>
-      <div className="footer__giant" aria-hidden="true">REFINERAI.</div>
-      <p className="footer__legal">© 2026 Refiner.ai. All rights reserved. Made with ❤️ by 👽</p>
+      <div className="footer__giant" aria-hidden="true">REFRACTAI.</div>
+      <p className="footer__legal">© 2026 RefractAI. All rights reserved. Made with ❤️ by 👽</p>
     </footer>
   );
 }

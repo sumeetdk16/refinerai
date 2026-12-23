@@ -86,7 +86,7 @@ function Hero() {
 
       <div className="hero__content">
         <h1 className="hero__title">
-          <span className="rise" style={{ "--i": 0 } as CSSProperties}>RefinerAI.</span>
+          <span className="rise" style={{ "--i": 0 } as CSSProperties}>RefractAI.</span>
           <em className="rise" style={{ "--i": 1 } as CSSProperties}>The prompt refinery.</em>
         </h1>
         <p className="hero__lede rise" style={{ "--i": 2 } as CSSProperties}>
@@ -111,7 +111,7 @@ function Statement() {
         ))}
       </h2>
       <p className="statement__sub" data-reveal>
-        Vague in, precise out. RefinerAI rewrites your draft in the structure each model reads best: XML for Claude,
+        Vague in, precise out. RefractAI rewrites your draft in the structure each model reads best: XML for Claude,
         Markdown for ChatGPT, one flowing line for Midjourney.
       </p>
       <ul className="engines">
