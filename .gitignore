@@ -6,3 +6,5 @@ original-build
 
 *.command
 .push-log.txt
+.deploy-log.txt
+.vercel
