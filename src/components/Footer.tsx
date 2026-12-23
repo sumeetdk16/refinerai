@@ -26,7 +26,6 @@ export default function Footer() {
 
   return (
     <footer className="footer" id="feedback">
-      <div className="footer__glow" aria-hidden="true" />
       <div className="footer__top">
         <div className="footer__brand">
           <Link to="/" className="wordmark">RefractAI.</Link>
