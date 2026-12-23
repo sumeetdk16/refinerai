@@ -132,18 +132,14 @@ section[id], footer[id] { scroll-margin-top: 84px; }
 .hero__meta { margin-top: 40px; font: 400 11px var(--mono); letter-spacing: 0.3em; text-transform: uppercase; color: rgba(255, 224, 224, 0.42); }
 .hero__meta span { margin: 0 12px; }
 .hero__cta {
-  display: inline-flex; align-items: center; gap: 12px; height: 58px; padding: 0 34px; margin-top: 8px; border-radius: 999px;
-  background: var(--ember); color: #120201; font: 600 16px var(--sans); letter-spacing: 0.02em;
-  box-shadow: 0 0 0 1px rgba(255, 140, 100, 0.5), 0 12px 40px rgba(255, 69, 0, 0.45), 0 0 80px rgba(255, 69, 0, 0.25);
-  transition: translate 0.35s var(--ease), scale 0.35s var(--ease), box-shadow 0.35s, background 0.3s;
+  display: inline-flex; align-items: center; gap: 10px; height: 52px; padding: 0 28px; margin-top: 8px; border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.28); background: rgba(255, 255, 255, 0.06); backdrop-filter: blur(10px);
+  color: #fff; font: 500 15px var(--sans); letter-spacing: 0.01em;
+  transition: background 0.35s, color 0.35s, border-color 0.35s, translate 0.35s var(--ease);
 }
-.hero__cta.rise {
-  animation-name: rise, cta-pulse; animation-duration: 1.4s, 2.8s; animation-delay: calc(0.25s + var(--i) * 0.14s), 2.4s; animation-iteration-count: 1, infinite; animation-fill-mode: forwards, none; animation-timing-function: var(--ease), ease-in-out;
-}
-.hero__cta span { transition: transform 0.35s var(--ease); }
-.hero__cta:hover { background: var(--ember-hi); translate: 0 -2px; scale: 1.03; box-shadow: 0 0 0 1px rgba(255, 170, 130, 0.7), 0 18px 50px rgba(255, 69, 0, 0.6), 0 0 110px rgba(255, 69, 0, 0.35); }
-.hero__cta:hover span { transform: translateX(4px); }
-@keyframes cta-pulse { 0%, 100% { box-shadow: 0 0 0 1px rgba(255, 140, 100, 0.5), 0 12px 40px rgba(255, 69, 0, 0.45), 0 0 80px rgba(255, 69, 0, 0.25); } 50% { box-shadow: 0 0 0 1px rgba(255, 160, 120, 0.7), 0 14px 50px rgba(255, 69, 0, 0.6), 0 0 120px rgba(255, 69, 0, 0.4); } }
+.hero__cta span { color: var(--ember-hi); transition: transform 0.35s var(--ease), color 0.35s; }
+.hero__cta:hover { background: #fff; color: #120201; border-color: #fff; translate: 0 -1px; }
+.hero__cta:hover span { color: var(--ember); transform: translateX(4px); }
 .rise { opacity: 0; transform: translateY(24px); filter: blur(10px); animation: rise 1.4s var(--ease) forwards; animation-delay: calc(0.25s + var(--i) * 0.14s); }
 @keyframes rise { to { opacity: 1; transform: none; filter: none; } }
 
