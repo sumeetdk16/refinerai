@@ -1,4 +1,4 @@
-import { ClerkProvider } from "@clerk/clerk-react";
+import { ClerkProvider } from "@clerk/react";
 import { StrictMode } from "react";
 import { createRoot } from "react-dom/client";
 import { BrowserRouter } from "react-router-dom";
@@ -20,7 +20,7 @@ createRoot(document.getElementById("root")!).render(
     {CLERK_KEY ? (
       <ClerkProvider
         publishableKey={CLERK_KEY}
-        appearance={{ variables: { colorPrimary: "#ff4500", colorBackground: "#0e0e0e", colorText: "#f5eded", colorInputBackground: "#161616", colorInputText: "#f5eded", borderRadius: "12px", fontFamily: "Inter Variable, sans-serif" } }}
+        appearance={{ variables: { colorPrimary: "#ff4500", colorBackground: "#0e0e0e", colorForeground: "#f5eded", colorInput: "#161616", colorInputForeground: "#f5eded", colorNeutral: "#f5eded", borderRadius: "12px", fontFamily: "Inter Variable, sans-serif" } }}
       >
         {app}
       </ClerkProvider>

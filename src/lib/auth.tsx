@@ -1,4 +1,4 @@
-import { SignInButton, UserButton, useAuth, useClerk, useUser } from "@clerk/clerk-react";
+import { SignInButton, UserButton, useAuth, useClerk, useUser } from "@clerk/react";
 import { useCallback, useMemo, type ReactNode } from "react";
 import { CLERK_KEY } from "./config";
 
