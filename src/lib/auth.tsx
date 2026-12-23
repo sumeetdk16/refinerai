@@ -8,6 +8,7 @@ export type Session = {
   getToken: () => Promise<string | null>;
   email: string;
   name: string;
+  id: string;
 };
 
 function useClerkSession(): Session {
@@ -16,10 +17,11 @@ function useClerkSession(): Session {
   const token = useCallback(async () => (isSignedIn ? getToken() : null), [isSignedIn, getToken]);
   const email = user?.primaryEmailAddress?.emailAddress ?? "";
   const name = user?.fullName || user?.firstName || "";
-  return useMemo(() => ({ isLoaded, isSignedIn: !!isSignedIn, getToken: token, email, name }), [isLoaded, isSignedIn, token, email, name]);
+  const id = user?.id ?? "";
+  return useMemo(() => ({ isLoaded, isSignedIn: !!isSignedIn, getToken: token, email, name, id }), [isLoaded, isSignedIn, token, email, name, id]);
 }
 
-const guest: Session = { isLoaded: true, isSignedIn: false, getToken: async () => null, email: "", name: "" };
+const guest: Session = { isLoaded: true, isSignedIn: false, getToken: async () => null, email: "", name: "", id: "" };
 function useGuestSession(): Session {
   return guest;
 }

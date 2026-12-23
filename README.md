@@ -13,14 +13,15 @@ Built by [Sumeet Kobarne](https://sumeetdk.me). It has a "Deep Red" landing page
   - Text, Image and Video modes, each with its own target engines (ChatGPT, Claude, Gemini, Perplexity, Midjourney, Nano Banana, DALL·E, Adobe Firefly, Sora, Veo 3, Pika, Kling)
   - 12 expert roles, plus your own custom roles (saved in the browser)
   - Token budget (Less / Balanced / More), creative liberty switch, aspect ratios for image and video
-  - 3 free refinements for guests; signed-in users get server-side daily limits and a saved-prompt library
+  - 3 free refinements for guests; signed-in users get 3 a day and a saved-prompt library (both kept in the browser)
+  - Step-by-step layout: engine, rough prompt, fine-tune; result and library tabs side by side
   - ⌘/Ctrl + Enter to refine, one-click copy and save
 - **Auth:** Clerk (modal sign-in). The app also runs without a Clerk key; everyone is then a guest.
 - Responsive with a mobile menu, honours reduced-motion settings, all images in WebP (about 0.5 MB total).
 
 ## Tech
 
-React 19 · Vite · TypeScript · React Router · Clerk · plain CSS (no UI framework).
+React 19 · Vite · TypeScript · React Router · Clerk · plain CSS (no UI framework) · Vercel serverless functions · Groq API.
 
 ## Getting started
 
@@ -33,22 +34,26 @@ npm run typecheck
 
 ### Configuration
 
-Defaults live in `src/lib/config.ts`. Override them with a `.env.local` file (see `.env.example`):
+Server settings go in **Vercel → Project → Settings → Environment Variables**:
+
+| Variable | Purpose |
+| --- | --- |
+| `GROQ_API_KEY` | **Required.** Free key from [console.groq.com/keys](https://console.groq.com/keys) |
+| `GROQ_MODEL` | Optional. Groq model to try first (default `llama-3.3-70b-versatile`, falls back to others if it's retired) |
+
+Front-end settings (optional) go in `.env.local` (see `.env.example`):
 
 | Variable | Purpose |
 | --- | --- |
 | `VITE_CLERK_PUBLISHABLE_KEY` | Clerk publishable key |
-| `VITE_API_URL` | Refine backend (default `https://refinerai-backend.onrender.com`) |
+| `VITE_API_URL` | Where the API lives. Empty in production (same site); in `npm run dev` it defaults to the live deployment |
 
-### Backend endpoints used
+### API (in `/api`)
 
 | Method & path | Used for |
 | --- | --- |
-| `POST /refine-guest` | Guest refinement |
-| `POST /refine` | Signed-in refinement (Bearer token) |
-| `GET /usage` | Plan and remaining limits |
-| `GET /prompts` · `POST /save-prompt` · `DELETE /prompts/:id` | Saved-prompt library |
-| `POST /feedback` | Footer feedback form |
+| `POST /api/refine` | Refines a prompt: `{ input, systemPrompt, mode }` → `{ output }` |
+| `POST /api/feedback` | Footer feedback form; entries appear in the Vercel Logs tab tagged `[feedback]` |
 
 ## Project structure
 
@@ -59,16 +64,18 @@ src/
   pages/About.tsx, Privacy.tsx
   components/Nav.tsx, Footer.tsx
   lib/prompt.ts          system-prompt builder
-  lib/api.ts             backend client
+  lib/api.ts             API client
+  lib/library.ts         saved prompts and daily usage (localStorage)
   lib/auth.tsx           Clerk wrapper with guest fallback
   lib/motion.ts          scroll reveal / parallax driver
   styles.css             design tokens and all styles
 public/                  showcase images, video, hero/ images
+api/                     serverless functions: refine (Groq), feedback
 ```
 
 ## Deploying
 
-Any static host works. On Vercel: **Add New → Project → Import** this repo. The Vite preset is detected automatically (build `npm run build`, output `dist`), and `vercel.json` rewrites every route to `index.html` for client-side routing. Every push to `main` then redeploys.
+Any static host works. On Vercel: **Add New → Project → Import** this repo. The Vite preset is detected automatically (build `npm run build`, output `dist`), `vercel.json` rewrites every non-API route to `index.html` for client-side routing, and the files in `api/` deploy as serverless functions. Add `GROQ_API_KEY` under Environment Variables, then every push to `main` redeploys.
 
 ## Credits
 
