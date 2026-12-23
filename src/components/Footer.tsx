@@ -54,7 +54,7 @@ export default function Footer() {
         </ul>
       </div>
       <div className="footer__giant" aria-hidden="true">REFRACTAI.</div>
-      <p className="footer__legal">© 2026 RefractAI. All rights reserved. Made with ❤️ by 👽</p>
+      <p className="footer__legal">© 2026 RefractAI. All rights reserved. Made by <a href="https://sumeetdk.me" target="_blank" rel="noopener noreferrer">Sumeet Kobarne</a></p>
     </footer>
   );
 }

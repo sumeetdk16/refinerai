@@ -2,7 +2,7 @@
 
 **The prompt refinery.** Paste a rough prompt, pick the AI it's for, and get back a production-ready prompt written in the structure that model reads best: XML for Claude, Markdown for ChatGPT, one flowing line for Midjourney.
 
-**Live:** https://refinerai-sigma.vercel.app
+**Live:** https://refractai-app.vercel.app
 
 Built by [Sumeet Kobarne](https://sumeetdk.me). It has a "Deep Red" landing page and a step-by-step refine studio.
 

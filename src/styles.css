@@ -352,3 +352,6 @@ section[id], footer[id] { scroll-margin-top: 84px; }
   .rise, .hero__hand img { opacity: 1; filter: none; transform: none; }
   .statement__text span { opacity: 1; }
 }
+
+.footer__legal a { color: #9ca3af; text-decoration: underline; text-underline-offset: 3px; }
+.footer__legal a:hover { color: #fff; }
