@@ -74,10 +74,12 @@ function Hero() {
         <div className="hero__grain" />
       </div>
 
-      <img className="hand hand--top" src="/hand_point.webp" alt="" aria-hidden="true" width="1100" height="962" fetchPriority="high" />
-      <img className="hand hand--bottom" src="/hand_open.webp" alt="" aria-hidden="true" width="1100" height="1023" fetchPriority="high" />
-
       <div className="hero__content">
+        <div className="touch" aria-hidden="true">
+          <img className="touch__hand touch__hand--l" src="/touch_left.webp" alt="" width="1985" height="845" fetchPriority="high" />
+          <img className="touch__hand touch__hand--r" src="/touch_right.webp" alt="" width="1985" height="845" fetchPriority="high" />
+          <span className="touch__spark" />
+        </div>
         <h1 className="hero__title">
           <span className="rise" style={{ "--i": 0 } as CSSProperties}>RefinerAI.</span>
           <em className="rise" style={{ "--i": 1 } as CSSProperties}>The prompt refinery.</em>
