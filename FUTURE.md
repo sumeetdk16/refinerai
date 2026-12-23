@@ -27,9 +27,9 @@ The "Some outputs after refinement" images are from the original RefinerAI.
 - Basic rate limit per IP on `/api/refine` (part of item 1).
 - Optional: Vercel Firewall rule or Cloudflare Turnstile on the refine button.
 
-## 6. Feedback inbox
-Feedback currently only appears in Vercel's Logs tab (tagged `[feedback]`).
-- Save it to the database, or forward it to email (Resend free tier) or a Discord/Slack webhook.
+## 6. Feedback box
+The footer feedback box was removed for now. The endpoint `api/feedback.js` still exists (it logs to Vercel's Logs tab, tagged `[feedback]`).
+- Bring the box back and save feedback to the database, or forward it to email (Resend free tier) or a Discord/Slack webhook.
 
 ## 7. Polish and housekeeping
 - Update `og.jpg` (link preview image) with the RefractAI name and the new hero.

@@ -8,7 +8,7 @@ Built by [Sumeet Kobarne](https://sumeetdk.me). It has a "Deep Red" landing page
 
 ## Features
 
-- **Landing page:** Superdesign "Deep Red" hero: red atmospheric backdrop, two floating hands reaching in from the corners, glowing serif headline, film grain and dot grid; scroll-driven word reveal; tilted "how it works" cards; parallax output gallery; before/after example; feedback form.
+- **Landing page:** Superdesign "Deep Red" hero: red atmospheric backdrop, two floating hands reaching in from the corners, glowing serif headline, film grain and dot grid; scroll-driven word reveal; tilted "how it works" cards; parallax output gallery; before/after example.
 - **Refine studio** (`/dashboard`):
   - Text, Image and Video modes, each with its own target engines (ChatGPT, Claude, Gemini, Perplexity, Midjourney, Nano Banana, DALL·E, Adobe Firefly, Sora, Veo 3, Pika, Kling)
   - 12 expert roles, plus your own custom roles (saved in the browser)
@@ -53,7 +53,7 @@ Front-end settings (optional) go in `.env.local` (see `.env.example`):
 | Method & path | Used for |
 | --- | --- |
 | `POST /api/refine` | Refines a prompt: `{ input, systemPrompt, mode }` → `{ output }` |
-| `POST /api/feedback` | Footer feedback form; entries appear in the Vercel Logs tab tagged `[feedback]` |
+| `POST /api/feedback` | Feedback endpoint (form currently hidden); entries appear in the Vercel Logs tab tagged `[feedback]` |
 
 ## Project structure
 
