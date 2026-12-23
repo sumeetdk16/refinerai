@@ -32,11 +32,6 @@ const AUDIENCE = [
   { who: "Designers", tags: ["UI prompts", "Midjourney", "Style control", "Image & video generation"] },
 ];
 
-const PLANS = [
-  { name: "Starter", price: "Free", blurb: "Perfect for trying the prompt refiner.", features: ["3 refinements a day", "Basic prompt optimization", "1 saved prompt", "Copy optimized prompt"], cta: "Start free", live: true },
-  { name: "Pro", price: "$8", per: "/ month", blurb: "Best for creators and developers.", features: ["Unlimited prompt refinements", "Advanced prompt optimization", "Multi-model support", "Role + instruction tuning", "Prompt history", "Export prompts"], cta: "Coming soon", featured: true },
-  { name: "Team", price: "$12", per: "/ month", blurb: "For teams building with AI.", features: ["Everything in Pro", "Shared prompt workspace", "Team prompt library", "Prompt version control", "Team usage analytics", "Priority support"], cta: "Coming soon" },
-];
 
 function Clock() {
   const [now, setNow] = useState(() => new Date());
@@ -99,7 +94,7 @@ function Hero() {
         </p>
         <Link to="/dashboard" className="ghost rise" style={{ "--i": 3 } as CSSProperties}>Refine a prompt</Link>
         <p className="hero__meta rise" style={{ "--i": 4 } as CSSProperties}>
-          <Clock /> <span>|</span> 3 free refinements · no sign-up
+          <Clock /> <span>|</span> ChatGPT · Claude · Gemini · Midjourney
         </p>
       </div>
     </header>
@@ -208,35 +203,6 @@ function Audience() {
   );
 }
 
-function Pricing() {
-  return (
-    <section className="pricing" id="pricing">
-      <h2 className="section-title" data-reveal>
-        Create perfect prompts
-        <em>instantly</em>
-      </h2>
-      <div className="plans">
-        {PLANS.map((p) => (
-          <article key={p.name} className={`plan${p.featured ? " plan--featured" : ""}`} data-reveal>
-            <div className="plan__head">
-              <h3>{p.name}</h3>
-              {!p.live && <span className="chip">Coming soon</span>}
-            </div>
-            <p className="plan__price">{p.price}<small>{p.per}</small></p>
-            <p className="plan__blurb">{p.blurb}</p>
-            <ul>{p.features.map((f) => <li key={f}>{f}</li>)}</ul>
-            {p.live ? (
-              <Link to="/dashboard" className="pill pill--block">{p.cta}</Link>
-            ) : (
-              <button className="pill pill--block" disabled>{p.cta}</button>
-            )}
-          </article>
-        ))}
-      </div>
-    </section>
-  );
-}
-
 export default function Landing() {
   useScrollMotion();
   return (
@@ -248,7 +214,6 @@ export default function Landing() {
         <How />
         <Showcase />
         <Audience />
-        <Pricing />
       </main>
       <Footer />
     </div>

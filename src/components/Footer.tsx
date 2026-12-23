@@ -50,7 +50,6 @@ export default function Footer() {
         <ul className="footer__links">
           <li><Link to="/about">About</Link></li>
           <li><Link to="/privacy">Privacy</Link></li>
-          <li><a href="/#pricing">Pricing</a></li>
           <li><Link to="/dashboard">Dashboard</Link></li>
         </ul>
       </div>

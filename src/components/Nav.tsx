@@ -5,7 +5,6 @@ import { Account, useSession } from "../lib/auth";
 const LINKS = [
   ["How it works", "/#how"],
   ["Showcase", "/#showcase"],
-  ["Pricing", "/#pricing"],
 ];
 
 export default function Nav() {

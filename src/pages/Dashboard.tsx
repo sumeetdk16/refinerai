@@ -82,7 +82,7 @@ export default function Dashboard() {
   async function refine() {
     if (!input.trim() || busy || !authReady) return;
     if (outOfRefines) {
-      setError(isSignedIn ? "Daily free refinement limit reached. Please try again tomorrow." : "Your 3 free demo refinements are finished. Sign in to keep refining.");
+      setError(isSignedIn ? "Daily free refinement limit reached. Please try again tomorrow." : "You've used your 3 guest refinements. Sign in to keep refining.");
       return;
     }
     setBusy(true);
@@ -167,8 +167,8 @@ export default function Dashboard() {
       <header className="studio__bar">
         <Link to="/" className="wordmark">RefinerAI.</Link>
         <div className="studio__bar-end">
-          <span className="meter" title={isSignedIn ? "Refinements left today" : "Free demo refinements left"}>
-            <b>{freePlan ? refinesLeft : "∞"}</b> {freePlan ? `of ${LIMITS.refinements} ${isSignedIn ? "left today" : "free refinements left"}` : "refinements"}
+          <span className="meter" title={isSignedIn ? "Refinements left today" : "Guest refinements left"}>
+            <b>{freePlan ? refinesLeft : "∞"}</b> {freePlan ? `of ${LIMITS.refinements} refinements left${isSignedIn ? " today" : ""}` : "refinements"}
           </span>
           {isSignedIn ? <Account /> : CLERK_KEY && <SignIn><button className="pill">Sign in</button></SignIn>}
         </div>
