@@ -86,7 +86,7 @@ export default function Dashboard() {
   async function refine() {
     if (!input.trim() || busy || !authReady) return;
     if (outOfRefines) {
-      setError(isSignedIn ? "You've used today's 3 refinements. Come back tomorrow." : "You've used your 3 guest refinements. Sign in to keep refining.");
+      setError(isSignedIn ? `You've used today's ${LIMITS.refinements} refinements. Come back tomorrow.` : `You've used your ${LIMITS.refinements} guest refinements. Sign in to keep refining.`);
       return;
     }
     setBusy(true);

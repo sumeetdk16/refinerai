@@ -13,7 +13,7 @@ Built by [Sumeet Kobarne](https://sumeetdk.me). It has a "Deep Red" landing page
   - Text, Image and Video modes, each with its own target engines (ChatGPT, Claude, Gemini, Perplexity, Midjourney, Nano Banana, DALL·E, Adobe Firefly, Sora, Veo 3, Pika, Kling)
   - 12 expert roles, plus your own custom roles (saved in the browser)
   - Token budget (Less / Balanced / More), creative liberty switch, aspect ratios for image and video
-  - 3 free refinements for guests; signed-in users get 3 a day and a saved-prompt library (both kept in the browser)
+  - 5 free refinements for guests; signed-in users get 5 a day and a saved-prompt library (both kept in the browser)
   - Step-by-step layout: engine, rough prompt, fine-tune; result and library tabs side by side
   - ⌘/Ctrl + Enter to refine, one-click copy and save
 - **Auth:** Clerk (modal sign-in). The app also runs without a Clerk key; everyone is then a guest.
