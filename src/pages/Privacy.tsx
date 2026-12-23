@@ -17,7 +17,7 @@ export default function Privacy() {
         {SECTIONS.map(([h, t]) => (
           <li key={h}><h2>{h}</h2><p>{t}</p></li>
         ))}
-        <li><h2>Contact</h2><p>For any questions, contact us at <a href="mailto:support@refiner.ai">support@refiner.ai</a>.</p></li>
+        <li><h2>Contact</h2><p>For any questions, reach out via <a href="https://sumeetdk.me" target="_blank" rel="noopener noreferrer">sumeetdk.me</a>.</p></li>
       </ol>
     </Page>
   );

@@ -2,7 +2,6 @@ import { useState, type FormEvent } from "react";
 import { Link } from "react-router-dom";
 import { api } from "../lib/api";
 import { useSession } from "../lib/auth";
-import { SOCIALS } from "../lib/config";
 
 export default function Footer() {
   const { email, name } = useSession();
@@ -41,12 +40,6 @@ export default function Footer() {
           )}
           {error && <p className="error">{error}</p>}
         </div>
-        <ul className="footer__links">
-          <li><a href={SOCIALS.linkedin} target="_blank" rel="noreferrer">LinkedIn</a></li>
-          <li><a href={SOCIALS.github} target="_blank" rel="noreferrer">GitHub</a></li>
-          <li><a href={SOCIALS.x} target="_blank" rel="noreferrer">X</a></li>
-          <li><a href={SOCIALS.peerlist} target="_blank" rel="noreferrer">Peerlist</a></li>
-        </ul>
         <ul className="footer__links">
           <li><Link to="/about">About</Link></li>
           <li><Link to="/privacy">Privacy</Link></li>

@@ -194,7 +194,7 @@ section[id], footer[id] { scroll-margin-top: 84px; }
 
 /* ── footer ────────────────────────────────────── */
 .footer { border-top: 1px solid var(--line); padding: 90px 0 36px; overflow: hidden; }
-.footer__top { width: min(1200px, 100% - 48px); margin: 0 auto; display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 40px; }
+.footer__top { width: min(1200px, 100% - 48px); margin: 0 auto; display: grid; grid-template-columns: 2fr 1fr; gap: 40px; }
 .footer__feedback h3 { font: 400 32px/1.15 var(--serif); margin-bottom: 22px; }
 .footer__feedback form { display: flex; gap: 10px; max-width: 460px; }
 .footer__feedback input { flex: 1; min-width: 0; height: 44px; padding: 0 18px; border-radius: 999px; border: 1px solid var(--line-strong); background: var(--surface); }
