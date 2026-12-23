@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState, type CSSProperties } from "react";
+import { useEffect, useRef, type CSSProperties } from "react";
 import { Link } from "react-router-dom";
 import Footer from "../components/Footer";
 import Nav from "../components/Nav";
@@ -32,15 +32,6 @@ const AUDIENCE = [
   { who: "Designers", tags: ["UI prompts", "Midjourney", "Style control", "Image & video generation"] },
 ];
 
-
-function Clock() {
-  const [now, setNow] = useState(() => new Date());
-  useEffect(() => {
-    const id = setInterval(() => setNow(new Date()), 15000);
-    return () => clearInterval(id);
-  }, []);
-  return <>{now.toLocaleTimeString("en-US", { hour: "numeric", minute: "2-digit" })}</>;
-}
 
 function Hero() {
   const ref = useRef<HTMLElement>(null);
@@ -92,9 +83,9 @@ function Hero() {
         <p className="hero__lede rise" style={{ "--i": 2 } as CSSProperties}>
           Paste your rough prompt. We refine it for clarity, structure and results, tuned for the model you&apos;re using.
         </p>
-        <Link to="/dashboard" className="ghost rise" style={{ "--i": 3 } as CSSProperties}>Refine a prompt</Link>
+        <Link to="/dashboard" className="hero__cta rise" style={{ "--i": 3 } as CSSProperties}>Refine a prompt <span aria-hidden="true">→</span></Link>
         <p className="hero__meta rise" style={{ "--i": 4 } as CSSProperties}>
-          <Clock /> <span>|</span> ChatGPT · Claude · Gemini · Midjourney
+          ChatGPT · Claude · Gemini · Midjourney · Sora
         </p>
       </div>
     </header>
@@ -132,7 +123,7 @@ function How() {
       </h2>
       <div className="cards">
         {STEPS.map((s, i) => (
-          <article key={s.n} className={`card${i === 0 ? " card--ember" : ""}`} style={{ "--k": i } as CSSProperties}>
+          <article key={s.n} className={`card card--${["ember", "rose", "wine"][i]}`} style={{ "--k": i } as CSSProperties}>
             <div className="card__head">
               <span className="card__icon" aria-hidden="true">{s.icon}</span>
               <span className="card__num">{s.n}</span>
