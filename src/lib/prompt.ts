@@ -41,7 +41,7 @@ export const DEFAULT_SETTINGS: Settings = {
   aspectRatio: "16:9",
 };
 
-/** The system prompt sent to the backend. Ported unchanged from the original app so refines behave the same. */
+/** The system prompt sent to the backend. */
 export function buildSystemPrompt(s: Settings, creativeLiberty: boolean) {
   const isImage = s.mode === "image";
   const isVideo = s.mode === "video";

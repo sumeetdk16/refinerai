@@ -4,7 +4,7 @@
 
 **Live:** https://refractai-app.vercel.app
 
-Built by [Sumeet Kobarne](https://sumeetdk.me). It has a "Deep Red" landing page and a step-by-step refine studio.
+Built by [Sumeet Kobarne](https://sumeetdk.me). It has a "Deep Red" landing page, a step-by-step refine studio and its own serverless backend on Groq.
 
 ## Features
 

@@ -19,7 +19,7 @@ Clerk runs in development mode (shows a "Development mode" tag, has usage limits
 - Switch the Clerk app to production with that domain and update `VITE_CLERK_PUBLISHABLE_KEY`.
 
 ## 4. Showcase with real outputs
-The "Some outputs after refinement" images are from the original RefinerAI.
+Replace the "Some outputs after refinement" images with fresh ones.
 - Run 6 refined prompts through Gemini (Nano Banana) or Midjourney, save the images to `public/`, and label each with the engine used.
 - Update the before/after example with a real refined prompt from RefractAI.
 
